@@ -43,6 +43,18 @@ The launcher starts [FastAPI documentation](http://127.0.0.1:8010/docs) on port 
 
 Send `Authorization: Bearer <access_token>` for predictions, history and logout. Send the original photo. Omit the framing fields for a full photo, or send `zoom` from 1 to 4 with `pan_x` and `pan_y` from 0 to 1. The position defaults to 0.5 on each axis. For example, `zoom=2`, `pan_x=1`, `pan_y=0` selects the top-right quarter. The backend applies the selection once to the original image before resizing. The same three fields are returned and stored in the result JSON. The `crop_scores` array is sorted from highest to lowest. The `crop` field identifies the condition model used. When manually selected, `crop_source` is `user` and `crop_confidence` is null. The router ranking remains available. The `prediction` field contains the top condition. The `alternatives` array holds the remaining results. The `top_k` parameter defaults to 3 and includes the winner. Leaflens requests 7 to cover every condition.
 
+## Training notebooks
+
+Open a notebook to review the training code and saved results. To rerun training in Google Colab, update the dataset and checkpoint paths for your Google Drive. The API loads the saved weights directly.
+
+| Model | Notebook | Trained weights |
+| --- | --- | --- |
+| Crop router | [CCMT_Parent_Crop_Classifier_MobileNetV3_Colab.ipynb](notebooks/CCMT_Parent_Crop_Classifier_MobileNetV3_Colab.ipynb) | [crop_router_model.pth](weights/crop_router_model.pth) |
+| Cashew | [ViT_Cashew.ipynb](notebooks/ViT_Cashew.ipynb) | [cashwe_model.pth](weights/cashwe_model.pth) |
+| Cassava | [ViT_Cassava.ipynb](notebooks/ViT_Cassava.ipynb) | [cassava_model.pth](weights/cassava_model.pth) |
+| Maize | [ViT_Maize.ipynb](notebooks/ViT_Maize.ipynb) | [maize_model.pth](weights/maize_model.pth) |
+| Tomato | [ViT_Tomato.ipynb](notebooks/ViT_Tomato.ipynb) | [tomato_model.pth](weights/tomato_model.pth) |
+
 ## Model files and settings
 
 The router uses `crop_router_model.pth`. The four classifiers use `cashwe_model.pth`, `cassava_model.pth`, `maize_model.pth` and `tomato_model.pth`. The cashew filename and the training labels `gumosis`, `grasshoper` and `verticulium wilt` preserve the original spellings. Use a separate mapping for display names in a mobile client.
