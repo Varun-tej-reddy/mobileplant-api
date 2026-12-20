@@ -1,0 +1,18 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+.DS_Store
+# Only the five release checkpoints are published.
+*.pth
+!weights/cashwe_model.pth
+!weights/cassava_model.pth
+!weights/maize_model.pth
+!weights/tomato_model.pth
+!weights/crop_router_model.pth
+
+*.mysql.json
+.db-config-path

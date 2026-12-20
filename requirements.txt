@@ -1,0 +1,14 @@
+anyio==4.16.0
+fastapi==0.168.1
+numpy==2.5.5
+opencv-python-headless==4.14.0.94
+pillow==13.0.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-multipart==0.0.34
+starlette==1.10.0
+torch==2.15.0
+torchvision==0.29.2
+uvicorn==0.57.0
+argon2-cffi==25.1.0
+mysql-connector-python==26.10.0

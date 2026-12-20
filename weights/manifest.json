@@ -1,0 +1,60 @@
+{
+  "router": {
+    "filename": "crop_router_model.pth",
+    "sha256": "dd8202f7aaa88e99e59a3fe0305ff2163bf738530429a1ecc9d9bef6de877167",
+    "labels": [
+      "cashew",
+      "cassava",
+      "maize",
+      "tomato"
+    ]
+  },
+  "classifiers": {
+    "cashew": {
+      "filename": "cashwe_model.pth",
+      "sha256": "8fe26c70cb3ffb4de60904fbfa8e4f3172b4116d6061baec28f95635de85e498",
+      "labels": [
+        "anthracnose",
+        "gumosis",
+        "healthy",
+        "leaf miner",
+        "red rust"
+      ]
+    },
+    "cassava": {
+      "filename": "cassava_model.pth",
+      "sha256": "c3ebed1aac1400c5de5fd06a56790642689fcb41a8cea9192272d66ff92f339a",
+      "labels": [
+        "bacterial blight",
+        "brown spot",
+        "green mite",
+        "healthy",
+        "mosaic"
+      ]
+    },
+    "maize": {
+      "filename": "maize_model.pth",
+      "sha256": "10a64eb3103a706613ac15ae8b45a8cea80299e75df7f02420dd3c99091a9638",
+      "labels": [
+        "fall armyworm",
+        "grasshoper",
+        "healthy",
+        "leaf beetle",
+        "leaf blight",
+        "leaf spot",
+        "streak virus"
+      ]
+    },
+    "tomato": {
+      "filename": "tomato_model.pth",
+      "sha256": "e393e330f2e82ae9e6ff812123757119137fefcefc3444e57ec1736e76316ad4",
+      "labels": [
+        "healthy",
+        "leaf blight",
+        "leaf curl",
+        "septoria leaf spot",
+        "verticulium wilt"
+      ]
+    }
+  }
+}
